@@ -1,0 +1,17 @@
+# Maxfiy ma'lumotlar
+.env
+.env.*
+
+# Buyurtma hisoblagichi (serverda yaratiladi)
+order_counter.txt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Tizim va muharrir fayllari
+.DS_Store
+.vscode/
+.idea/
